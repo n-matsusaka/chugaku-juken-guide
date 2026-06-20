@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小学4年生でもわかる！東京 中高一貫 進学ガイド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rounded:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+    --ink:#33384d;
+    --sky:#5ec9f2;
+    --grass:#7bd389;
+    --sun:#ffd23f;
+    --berry:#ff6f91;
+    --grape:#9b8cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:var(--rounded);
+    color:var(--ink);
+    background:
+      radial-gradient(circle at 12% 8%, #fff6d6 0 8%, transparent 9%),
+      radial-gradient(circle at 88% 14%, #ffe0ea 0 7%, transparent 8%),
+      linear-gradient(180deg,#eaf7ff 0%, #f3fbff 30%, #fffdf5 100%);
+    background-attachment:fixed;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px 80px;}
+
+  /* ===== ヘッダー ===== */
+  header.hero{
+    position:relative;
+    margin:22px 0 14px;
+    padding:34px 26px 30px;
+    border-radius:34px;
+    background:linear-gradient(135deg,#ffd23f 0%, #ff9a62 30%, #ff6f91 60%, #9b8cff 100%);
+    color:#fff;
+    text-align:center;
+    box-shadow:0 14px 0 #e9c64f33, 0 20px 45px #ff6f9133;
+    overflow:hidden;
+  }
+  header.hero::before{
+    content:"✏️ 📚 🏫 🌸 ⭐ 🚃 📖 🎒";
+    position:absolute;top:8px;left:0;right:0;
+    font-size:18px;letter-spacing:18px;opacity:.35;white-space:nowrap;
+  }
+  .hero .pill{
+    display:inline-block;background:#fff;color:#ff6f91;font-weight:900;
+    padding:6px 18px;border-radius:999px;font-size:15px;margin-bottom:12px;
+    box-shadow:0 4px 0 #00000012;
+  }
+  .hero h1{
+    font-size:clamp(28px,5.2vw,50px);font-weight:900;letter-spacing:1px;
+    text-shadow:0 3px 0 #00000018;line-height:1.25;
+  }
+  .hero h1 .big{font-size:1.18em;color:#fff;}
+  .hero .sub{
+    margin-top:12px;font-size:clamp(14px,2.2vw,19px);font-weight:700;
+    background:#ffffff2e;display:inline-block;padding:7px 18px;border-radius:999px;
+  }
+  .hero .who{margin-top:14px;font-size:14px;font-weight:700;opacity:.95;}
+
+  /* ===== 吹き出し解説 ===== */
+  .speech{
+    display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;
+    background:#fff;border:3px dashed #5ec9f2;border-radius:26px;
+    padding:20px 24px;margin:24px 0;box-shadow:0 8px 0 #5ec9f21f;
+  }
+  .speech .face{font-size:46px;line-height:1;flex:0 0 auto;}
+  .speech .body h2{font-size:21px;color:#2a9fd0;margin-bottom:4px;}
+  .speech .body p{font-size:15.5px;}
+  .speech .body b{color:#ff6f91;}
+
+  /* ===== セクション見出し ===== */
+  .sec-title{
+    display:flex;align-items:center;gap:10px;
+    font-size:clamp(20px,3.4vw,28px);font-weight:900;
+    margin:38px 0 6px;
+  }
+  .sec-title .em{font-size:1.3em;}
+  .sec-desc{font-size:14.5px;color:#5b6275;margin-bottom:16px;}
+
+  /* ===== 地元アクセス スポットライト ===== */
+  .spotlight{
+    background:linear-gradient(135deg,#e9fff0,#e7f6ff);
+    border:3px solid #7bd389;border-radius:26px;padding:22px 22px 8px;
+    margin-bottom:8px;box-shadow:0 8px 0 #7bd3891f;
+  }
+  .spotlight h2{font-size:20px;color:#2f9e57;display:flex;align-items:center;gap:8px;}
+  .spotlight .home{font-size:14px;color:#5b6275;margin:4px 0 14px;}
+  .access-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:12px;}
+  .access-card{background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 4px 14px #0000000d;border-left:8px solid var(--grass);}
+  .access-card .nm{font-weight:900;font-size:16.5px;}
+  .access-card .tm{font-size:22px;font-weight:900;color:#2f9e57;}
+  .access-card .rt{font-size:12.5px;color:#5b6275;}
+  .access-card.gold{border-left-color:#ffb43f;}
+  .access-card.gold .tm{color:#e08a00;}
+
+  /* ===== 凡例 ===== */
+  .legend{display:flex;flex-wrap:wrap;gap:10px 18px;background:#fff;border-radius:18px;padding:14px 18px;margin:14px 0 4px;box-shadow:0 4px 14px #0000000a;font-size:13.5px;font-weight:700;}
+  .legend .k{display:inline-flex;align-items:center;gap:6px;}
+  .badge-mark{font-weight:900;border-radius:8px;padding:1px 8px;color:#fff;font-size:13px;}
+  .m-good{background:#2f9e57;}
+  .m-ok{background:#3a9bd8;}
+  .m-far{background:#b0883f;}
+
+  /* ===== ゾーンバンド ===== */
+  .zone-band{
+    border-radius:22px;padding:14px 22px;margin:36px 0 18px;color:#fff;font-weight:900;
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    box-shadow:0 8px 0 #00000012;
+  }
+  .zone-band .z-em{font-size:30px;}
+  .zone-band .z-name{font-size:clamp(18px,3vw,24px);}
+  .zone-band .z-note{font-size:13.5px;font-weight:700;background:#ffffff33;padding:4px 12px;border-radius:999px;margin-left:auto;}
+  .zone1{background:linear-gradient(120deg,#ff6f91,#ff9a62);}
+  .zone2{background:linear-gradient(120deg,#9b8cff,#5ec9f2);}
+  .zone3{background:linear-gradient(120deg,#7bd389,#3a9bd8);}
+
+  /* ===== 学校カード ===== */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px;}
+  .card{
+    background:#fff;border-radius:24px;overflow:hidden;position:relative;
+    box-shadow:0 8px 22px #00000010;border:1px solid #00000008;
+    transition:transform .15s ease, box-shadow .15s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 30px #00000018;}
+  .card .top{padding:16px 18px 12px;color:#fff;position:relative;}
+  .card .top .no{
+    position:absolute;top:14px;right:16px;font-size:34px;font-weight:900;opacity:.45;
+  }
+  .card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;}
+  .tag{font-size:11.5px;font-weight:800;background:#ffffff33;padding:2px 9px;border-radius:999px;}
+  .card h3{font-size:21px;font-weight:900;letter-spacing:.5px;line-height:1.25;}
+  .card .meta{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;}
+  .chip{background:#fff;border-radius:12px;padding:5px 11px;line-height:1.15;box-shadow:0 3px 0 #00000010;}
+  .chip .lbl{display:block;font-size:10px;font-weight:800;color:#8a90a3;}
+  .chip .val{font-size:17px;font-weight:900;}
+  .chip.hensa .val{color:#ff6f91;}
+  .chip.acc .val{font-size:14px;}
+  .mark{font-weight:900;border-radius:7px;padding:0 7px;color:#fff;font-size:13px;margin-right:4px;}
+  .card .body{padding:14px 18px 18px;flex:1;display:flex;flex-direction:column;gap:9px;}
+  .feat{list-style:none;display:flex;flex-direction:column;gap:5px;}
+  .feat li{font-size:14px;padding-left:24px;position:relative;}
+  .feat li::before{content:"✔";position:absolute;left:0;color:#7bd389;font-weight:900;}
+  .info{display:flex;gap:10px;align-items:center;font-size:12.5px;color:#5b6275;background:#f5f7fb;border-radius:12px;padding:8px 10px;}
+  .info .txt{flex:1;}
+  .info b{color:#33384d;}
+  .reco{
+    margin-top:auto;font-weight:800;font-size:14px;color:#fff;
+    border-radius:14px;padding:9px 13px;background:linear-gradient(120deg,#ffb43f,#ff8a5c);
+    box-shadow:0 4px 0 #00000010;
+  }
+  .reco .q{font-size:18px;}
+  .home-flag{
+    position:absolute;top:-10px;left:14px;background:#ff3d6e;color:#fff;
+    font-size:12px;font-weight:900;padding:4px 12px;border-radius:999px;
+    box-shadow:0 4px 10px #ff3d6e55;z-index:2;
+  }
+
+  /* ===== ポイント ===== */
+  .points{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:14px;}
+  .point{background:#fff;border-radius:20px;padding:18px;text-align:center;box-shadow:0 6px 18px #0000000d;border-top:6px solid var(--sky);}
+  .point .ic{font-size:38px;}
+  .point h4{font-size:16px;margin:6px 0 4px;color:#2a9fd0;}
+  .point p{font-size:13px;color:#5b6275;}
+  .point:nth-child(2){border-top-color:var(--berry);} .point:nth-child(2) h4{color:#e0507a;}
+  .point:nth-child(3){border-top-color:var(--grass);} .point:nth-child(3) h4{color:#2f9e57;}
+  .point:nth-child(4){border-top-color:var(--grape);} .point:nth-child(4) h4{color:#7a6cf0;}
+
+  /* ===== まとめ ===== */
+  .summary{
+    margin-top:40px;background:linear-gradient(135deg,#9b8cff,#5ec9f2);color:#fff;
+    border-radius:30px;padding:30px 26px;text-align:center;box-shadow:0 12px 30px #9b8cff33;
+  }
+  .summary h2{font-size:clamp(22px,4vw,30px);font-weight:900;margin-bottom:10px;}
+  .summary p{font-size:15.5px;font-weight:600;max-width:760px;margin:0 auto 6px;}
+  .summary .cheer{margin-top:16px;font-size:18px;font-weight:900;background:#ffffff2e;display:inline-block;padding:10px 22px;border-radius:999px;}
+
+  .note{font-size:11.5px;color:#8a90a3;margin-top:22px;line-height:1.7;}
+  .note a{color:#3a9bd8;}
+
+  /* ===== 校舎の実写真（バナー・クリックで公式HP） ===== */
+  .photo{display:block;text-decoration:none;cursor:pointer;position:relative;height:165px;
+    background-size:cover;background-position:center;background-color:#dfe6ef;}
+  .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 50%,#00000045);transition:background .15s ease;}
+  .photo:hover::after{background:linear-gradient(180deg,#00000022 30%,#00000066);}
+  .photo .no{position:absolute;top:8px;right:10px;z-index:2;font-size:30px;font-weight:900;color:#fff;
+    text-shadow:0 2px 6px #0009;background:#0000004d;border-radius:12px;padding:0 13px;line-height:1.35;}
+  .photo .cap{position:absolute;left:10px;bottom:7px;z-index:2;font-size:10.5px;color:#fff;
+    background:#0000005e;border-radius:8px;padding:1px 8px;font-weight:700;}
+  .photo .hp-hint{position:absolute;right:10px;bottom:7px;z-index:2;font-size:10.5px;color:#fff;font-weight:800;
+    background:#00000066;border-radius:8px;padding:2px 9px;transition:background .15s ease;}
+  .photo:hover .hp-hint{background:#1a73e8;}
+  /* ===== 制服ミニイラスト ===== */
+  .uni-mini{display:flex;flex-direction:column;align-items:center;flex:0 0 auto;width:56px;
+    background:#f3f9ff;border-radius:12px;padding:6px 2px 4px;}
+  .uni-mini svg{height:50px;width:auto;display:block;}
+  .uni-mini b{font-size:10.5px;font-weight:800;color:#5b6275;text-align:center;line-height:1.2;margin-top:2px;}
+  .photo-links{display:flex;gap:8px;margin-top:9px;}
+  .photo-btn{flex:1;text-align:center;text-decoration:none;font-size:12.5px;font-weight:800;
+    padding:9px 6px;border-radius:13px;background:#eef3ff;color:#3a5bd0;border:1.5px solid #d3deff;
+    transition:background .12s ease;}
+  .photo-btn:hover{background:#dde8ff;}
+  .photo-btn.off{background:#fff4ee;color:#e0712f;border-color:#ffd9c2;}
+  .photo-btn.off:hover{background:#ffe7d8;}
+
+  @media (max-width:480px){
+    .cards{grid-template-columns:1fr;}
+    .hero{border-radius:24px;}
+  }
+  @media print{
+    body{background:#fff;}
+    .card,.point,.access-card{box-shadow:none;border:1px solid #ddd;}
+    .card:hover{transform:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ヘッダー -->
+  <header class="hero">
+    <span class="pill">小学4年生でもわかる！</span>
+    <h1>東京の<span class="big">中高一貫</span><br>進学ガイド 🏫✨</h1>
+    <div class="sub">本命は 早稲田・海城クラス 〜 その一個下まで／大泉学園から通える学校あつめ</div>
+    <div class="who">🚃 練馬区 東大泉（大泉学園駅）から かよえる 20校をしょうかい！（男子校＋共学。女子校はのぞいています）</div>
+  </header>
+
+  <!-- 解説 -->
+  <div class="speech">
+    <div class="face">🤔</div>
+    <div class="body">
+      <h2>中高一貫校って なに？</h2>
+      <p>中学から高校まで <b>6年間</b> をまとめて学べる学校だよ。とちゅうで高校受験がないから、<b>じっくり勉強や部活、行事に取りくめる</b>のがいいところ！　このガイドでは、君が「ここで学びたい！」と思える学校をいっしょにさがそう。🔍</p>
+    </div>
+  </div>
+
+  <!-- 地元アクセス スポットライト -->
+  <div class="sec-title"><span class="em">🚃</span>家から近い学校はどこ？</div>
+  <div class="sec-desc">通学はまいにちのこと。大泉学園駅から近いと、その分ねむれて部活もできる！　とくに近い学校をピックアップしたよ。</div>
+  <div class="spotlight">
+    <h2>⭐ 大泉学園から アクセス◎ の学校</h2>
+    <div class="home">🏠 おうちの最寄り：西武池袋線「大泉学園駅」（練馬区東大泉）</div>
+    <div class="access-grid" id="accessGrid"></div>
+  </div>
+
+  <!-- 凡例 -->
+  <div class="legend">
+    <span class="k">アクセスのめやす：</span>
+    <span class="k"><span class="badge-mark m-good">◎</span> 約25分まで（とても近い）</span>
+    <span class="k"><span class="badge-mark m-ok">○</span> 約26〜40分（ふつう）</span>
+    <span class="k"><span class="badge-mark m-far">△</span> 約41分〜（すこし遠い）</span>
+    <span class="k">｜偏差値は四谷大塚の<b>目安</b>（模試・回によって前後します）</span>
+  </div>
+
+  <!-- ゾーン1 -->
+  <div class="zone-band zone1">
+    <span class="z-em">🔥</span><span class="z-name">本命・チャレンジゾーン</span>
+    <span class="z-note">偏差値 63〜67 ／ 早稲田・海城クラス</span>
+  </div>
+  <div class="cards" id="zone1"></div>
+
+  <!-- ゾーン2 -->
+  <div class="zone-band zone2">
+    <span class="z-em">⭐</span><span class="z-name">実力そうおうゾーン（一個下）</span>
+    <span class="z-note">偏差値 58〜64</span>
+  </div>
+  <div class="cards" id="zone2"></div>
+
+  <!-- ゾーン3 -->
+  <div class="zone-band zone3">
+    <span class="z-em">🎯</span><span class="z-name">おさえ・地元ゾーン</span>
+    <span class="z-note">偏差値 〜58 ／ 通いやすさ◎・地元も</span>
+  </div>
+  <div class="cards" id="zone3"></div>
+
+  <!-- 学校選びのポイント -->
+  <div class="sec-title"><span class="em">🧭</span>学校えらびの 4つのポイント</div>
+  <div class="points">
+    <div class="point"><div class="ic">🚌</div><h4>通いやすい場所？</h4><p>毎日通うから、家からの時間や乗りかえをチェックしよう。</p></div>
+    <div class="point"><div class="ic">🏫</div><h4>校風は合ってる？</h4><p>自由／面倒見がよい、男子校／共学。自分に合う雰囲気を見てみよう。</p></div>
+    <div class="point"><div class="ic">🔬</div><h4>学びたいことある？</h4><p>理科・英語・国際…得意やワクワクをのばせる学校を選ぼう。</p></div>
+    <div class="point"><div class="ic">⚽</div><h4>部活は？</h4><p>やりたい部活や行事があるか、どんな活動が盛んかチェック！</p></div>
+  </div>
+
+  <!-- まとめ -->
+  <div class="summary">
+    <h2>まとめ 🌈</h2>
+    <p>中高一貫校は、6年間で大きく成長できる学校です。偏差値だけじゃなく、<b>「ここで学びたい！」「この学校でがんばりたい！」</b>と思える学校を見つけることが大切。</p>
+    <p>まずは気になった学校の文化祭や説明会に行ってみよう。実際に見ると、ワクワクする学校がきっと見つかるよ。</p>
+    <div class="cheer">🎒 自分の未来に向かって、一歩ふみ出そう！ 💪</div>
+  </div>
+
+  <p class="note">
+    ※ 偏差値は四谷大塚（2024〜2025年度）の合格可能性80%を目安にした数値で、模試の種類や入試回によって前後します。最新・正確な情報は必ず各校の公式ホームページや説明会で確認してください。<br>
+    ※ アクセス時間は「大泉学園駅」発の朝の登校時間帯を想定したおおよその目安（電車＋乗りかえ＋最寄り駅から徒歩）です。実際の所要時間は経路や時間帯で変わります。<br>
+    ※ 立教新座は埼玉県、その他は東京都の学校です。女子校はのぞいています。併願の定番として1月入試の栄東・開智（埼玉）なども検討の余地があります。<br>
+    ※ 写真は一部、武蔵＝東門、芝＝東京タワーからの遠景、三田国際＝旧・戸板女子時代の校舎、世田谷学園＝正門 です（いずれも同一キャンパス）。
+  </p>
+
+  <p class="note" id="credits">
+    <b>校舎写真クレジット（出典：Wikimedia Commons）</b><br>
+    早稲田＝Hykw-a4（CC BY-SA 3.0）／早大学院＝Nyao148（CC BY-SA 3.0）／海城＝OER2452（CC BY-SA 4.0）／麻布＝SANDO（CC BY-SA 3.0）／駒場東邦＝IZUMI SAKAI（Copyrighted free use）／都立小石川＝SANDO（CC BY-SA 3.0）／武蔵＝Ebitiri2008（CC BY-SA 4.0）／早稲田実業＝IZUMI SAKAI（Copyrighted free use）／芝＝Rs1421（CC BY-SA 3.0）／本郷＝あばさー（Public Domain）／都立富士高附属＝Koh-etsu（Public Domain）／広尾学園小石川＝Nyao148（CC BY-SA 3.0）／三田国際＝IZUMI SAKAI（Copyrighted free use）／世田谷学園＝Mithubishi（CC BY-SA 3.0）／都立武蔵附属＝SANDO（CC BY-SA 3.0）／城北＝Abasaa（Public Domain）／暁星＝Nyao148（CC BY-SA 3.0）／巣鴨＝Abasaa（Public Domain）／桐朋＝江戸村のとくぞう（CC BY-SA 4.0）／都立大泉附属＝あばさー（Public Domain）。
+    各画像は <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> より。CC BY-SA 系は同条件での再配布が必要です。
+  </p>
+
+</div>
+
+<script>
+// ===== 学校データ（偏差値は四谷大塚目安） =====
+const schools = [
+  // ===== ゾーン1：本命・チャレンジ（偏差値63〜） =====
+  { zone:1, no:1, name:"早稲田中学", type:"男子校", color:"#7a2d2d", hensa:"64〜67", acc:"○", accMin:"約35分", route:"西武池袋線→高田馬場→地下鉄／早稲田駅",
+    uni:"学ラン", hp:"https://www.waseda-h.ed.jp/", img:"s1.jpg",
+    feats:["自由でのびのび、自分で考える力を大切にする校風","早稲田大学へ約半数が推薦進学。東大など難関大もねらえる","行事・部活がとても盛ん"],
+    info:"学ラン｜早大へ約50%推薦＋東大などの難関大も多数", reco:"自分らしく、のびのび学びたい人！" },
+
+  { zone:1, no:2, name:"早稲田大学高等学院 中学部", type:"男子校", color:"#6b2532", hensa:"65", acc:"◎", accMin:"約20〜25分", route:"大泉学園駅からバス1本「早稲田高等学院」下車／上石神井 徒歩7分", home:true, flag:"⭐ 本命！",
+    uni:"標準服", hp:"https://www.waseda.jp/school/jhs/", img:"s21.jpg",
+    feats:["練馬区にある早稲田大学の附属校（地元アクセス◎）","早稲田大学へほぼ100%が推薦進学＝大学受験のない6年間","自由な校風で、好きなテーマを深掘りする探究・卒業研究"],
+    info:"標準服（自由な運用）｜早稲田大学へほぼ100%推薦進学", reco:"早稲田大学を本命に、自由に好きを深めたい人！" },
+
+  { zone:1, no:3, name:"海城中学", type:"男子校", color:"#1f4e6b", hensa:"62〜65", acc:"○", accMin:"約30〜35分", route:"西武池袋線→池袋→JR新大久保 徒歩5分",
+    uni:"学ラン", hp:"https://www.kaijo.ed.jp/", img:"s2.jpg",
+    feats:["「新しい紳士」を育てる落ち着いた校風","ディベートや実験など“考える授業”が充実","社会科見学やプロジェクト学習が豊富"],
+    info:"学ラン｜東大・国公立医学部に強い", reco:"しっかり考える力をつけたい人！" },
+
+  { zone:1, no:4, name:"麻布中学", type:"男子校", color:"#3a3a55", hensa:"64", acc:"△", accMin:"約45分", route:"西武池袋線→…→広尾 徒歩",
+    uni:"私服", hp:"https://www.azabu-jh.ed.jp/", img:"s3.jpg",
+    feats:["御三家のひとつ。制服も校則もほぼない超自由な校風","自分の頭で考えることを最重視","文化祭や行事が個性的でとても盛ん"],
+    info:"私服OK｜東大合格者数トップクラス", reco:"自由な環境で個性を伸ばしたい人！" },
+
+  { zone:1, no:5, name:"駒場東邦中学", type:"男子校", color:"#5a3b7a", hensa:"64", acc:"△", accMin:"約45分", route:"→渋谷→京王井の頭線 駒場東大前",
+    uni:"学ラン", hp:"https://www.komabajh.toho-u.ac.jp/", img:"s5.jpg",
+    feats:["面倒見がよく、しっかり学べる","理系・医学部にとても強い","落ち着いた校風で6年間じっくり"],
+    info:"学ラン｜東大・医学部に強い", reco:"理系でトップを目指したい人！" },
+
+  { zone:1, no:6, name:"東京都立小石川中等教育", type:"共学・都立", color:"#1f6f8f", hensa:"目安64", acc:"○", accMin:"約35分", route:"池袋→巣鴨／三田線 千石",
+    uni:"標準服", hp:"https://www.metro.ed.jp/koishikawa-s/", img:"s6.jpg",
+    feats:["公立だから学費が安い6年一貫校","「理数教育」と国際教育が看板","自分で課題を探究する授業が充実"],
+    info:"標準服｜💰学費が安い・都立トップの進学実績", reco:"公立で高みを目指したい人！" },
+
+  { zone:1, no:7, name:"武蔵中学", type:"男子校", color:"#2f6b4f", hensa:"63", acc:"◎", accMin:"約20〜25分", route:"西武池袋線で江古田駅→徒歩7分（同じ路線！）", home:true, photoCap:"📷 東門",
+    uni:"学ラン", hp:"https://www.musashi.ed.jp/", img:"s4.jpg",
+    feats:["御三家のひとつ。自分でとことん調べる“探究”が名物","ヤギの世話など本物にふれる学び","自由でのんびりした校風"],
+    info:"学ラン｜少人数で国公立大に強い", reco:"好きを深く掘り下げたい人！" },
+
+  { zone:1, no:8, name:"早稲田実業学校中等部", type:"共学", color:"#7a2d2d", hensa:"63", acc:"△", accMin:"約40〜50分", route:"→国分寺（JR／西武）",
+    uni:"ブレザー", hp:"https://www.wasedajg.ed.jp/", img:"s8.jpg",
+    feats:["男女いっしょの共学校","早稲田大学へほぼ全員が推薦進学できる安心感","野球など部活がとても強い"],
+    info:"ブレザー｜早大へ約95%推薦", reco:"早稲田大学に進みたい人！" },
+
+  // ===== ゾーン2：実力相応（偏差値58〜64） =====
+  { zone:2, no:9, name:"芝中学", type:"男子校", color:"#6b4a1f", hensa:"59〜64", acc:"△", accMin:"約50〜55分", route:"→神谷町 徒歩5分／御成門 徒歩7分", photoCap:"📷 遠景（東京タワーより）",
+    uni:"学ラン", hp:"https://www.shiba.ac.jp/", img:"s22.jpg",
+    feats:["お寺がもとの、思いやりを大切にするおおらかな男子校","生徒が主役の学園祭が名物","都心でのびのび、難関大に強い進学校"],
+    info:"学ラン｜東大18名(2024)など難関大に強い", reco:"のびのび難関大、行事を全力で楽しみたい人！" },
+
+  { zone:2, no:10, name:"本郷中学", type:"男子校", color:"#3a5a7a", hensa:"60〜62", acc:"○", accMin:"約30〜35分", route:"池袋→JR巣鴨 徒歩",
+    uni:"学ラン", hp:"https://www.hongo.ed.jp/", img:"s9.jpg",
+    feats:["「文武両道」で部活も勉強も全力","面倒見がよく成績がぐんぐん伸びる","行事・クラブが盛ん"],
+    info:"学ラン｜近年、難関大の実績が急上昇", reco:"勉強も部活もがんばりたい人！" },
+
+  { zone:2, no:11, name:"東京都立富士高校附属中", type:"共学・都立", color:"#2f7a6b", hensa:"目安61", acc:"○", accMin:"約40分", route:"→中野富士見町 徒歩2分",
+    uni:"標準服", hp:"https://www.metro.ed.jp/fuji-s/", img:"s25.jpg",
+    feats:["公立で学費が安い人気の6年一貫校","「自主自律・文武両道」で勉強も部活も","SSH指定で理数・探究教育に力"],
+    info:"標準服｜💰学費が安い・SSHの理数探究", reco:"理科や実験が好きで探究したい人！" },
+
+  { zone:2, no:12, name:"広尾学園小石川中学", type:"共学", color:"#2a8f8f", hensa:"60〜63", acc:"○", accMin:"約35分", route:"池袋→巣鴨／三田線 千石",
+    uni:"ブレザー", hp:"https://hiroo-koishikawa.ed.jp/", img:"s10.jpg",
+    feats:["新しい共学校で人気上昇中","国際教育・ICT教育が進んでいる","きれいな校舎と設備"],
+    info:"ブレザー｜グローバル志向の新しい学び", reco:"新しい国際的な環境で学びたい人！" },
+
+  { zone:2, no:13, name:"三田国際科学学園中学", type:"共学", color:"#1f7a9b", hensa:"目安56〜63", acc:"△", accMin:"約50分", route:"→渋谷→東急田園都市線 用賀", photoCap:"📷 校舎（旧·戸板女子）",
+    uni:"ブレザー", hp:"https://www.mita-is.ed.jp/", img:"s11.jpg",
+    feats:["サイエンス＆国際を看板にした共学校","英語・理科の探究が充実","きれいな校舎で新しい学び（コース制）"],
+    info:"ブレザー｜コースで偏差値が変わる", reco:"理科や英語にワクワクする人！" },
+
+  { zone:2, no:14, name:"世田谷学園中学", type:"男子校", color:"#3a5566", hensa:"目安56〜62", acc:"△", accMin:"約50〜55分", route:"→三軒茶屋 徒歩10分", photoCap:"📷 正門",
+    uni:"学ラン", hp:"https://www.setagayagakuen.ac.jp/", img:"s24.jpg",
+    feats:["禅（ぜん）の心を取り入れた落ち着いた男子校","「今をひたむきに」コツコツ努力する校風","三軒茶屋の便利な立地・手厚い学習サポート"],
+    info:"学ラン｜禅の教育・難関大の実績が上昇", reco:"落ち着いてコツコツ、難関大を目指したい人！" },
+
+  { zone:2, no:15, name:"東京都立武蔵高校附属中", type:"共学・都立", color:"#2f6b4f", hensa:"目安58〜60", acc:"○", accMin:"約35〜40分", route:"→武蔵境",
+    uni:"標準服", hp:"https://www.metro.ed.jp/musashi-h/", img:"s13.jpg",
+    feats:["公立で学費が安い6年一貫校","探究と国際理解教育に力を入れる","落ち着いた進学校"],
+    info:"標準服｜💰学費が安い・都立の人気校", reco:"公立で着実に伸びたい人！" },
+
+  // ===== ゾーン3：おさえ・地元（偏差値〜58） =====
+  { zone:3, no:16, name:"城北中学", type:"男子校", color:"#3a4a8a", hensa:"55〜59", acc:"○", accMin:"約30〜35分", route:"→上板橋（東武東上線・比較的近い）",
+    uni:"学ラン", hp:"https://www.johoku.ac.jp/", img:"s14.jpg",
+    feats:["「着実・勤勉・自主」を大切にする男子校","面倒見がよく部活も盛ん","広いグラウンドでのびのび"],
+    info:"学ラン｜難関大の実績が安定", reco:"勉強も運動もバランスよく！" },
+
+  { zone:3, no:17, name:"暁星中学", type:"男子校", color:"#2d3a6b", hensa:"55〜58", acc:"○", accMin:"約35〜40分", route:"→飯田橋 徒歩8分／九段下 徒歩5分",
+    uni:"学ラン", hp:"https://www.gyosei-e.ed.jp/", img:"s23.jpg",
+    feats:["カトリックの教えで礼儀・思いやりを育てる男子校","英語に加えフランス語も学べる","サッカーが伝統的に強い"],
+    info:"学ラン｜医歯薬系に強い・仏語／サッカー", reco:"医師を目指す・国際やスポーツが好きな人！" },
+
+  { zone:3, no:18, name:"巣鴨中学", type:"男子校", color:"#4a3a6a", hensa:"56〜58", acc:"○", accMin:"約30分", route:"池袋→大塚／巣鴨 徒歩",
+    uni:"学ラン", hp:"https://www.sugamo.ed.jp/", img:"s15.jpg",
+    feats:["「努力主義」で心と体をきたえる伝統男子校","大菩薩峠越えなどユニークな行事","部活も盛ん"],
+    info:"学ラン｜難関大に強い", reco:"文武両道でたくましくなりたい人！" },
+
+  { zone:3, no:19, name:"桐朋中学", type:"男子校", color:"#3a6a6a", hensa:"56〜58", acc:"△", accMin:"約45〜50分", route:"→国立",
+    uni:"私服", hp:"https://www.toho.ed.jp/", img:"s16.jpg",
+    feats:["自由でのびのびした校風","音楽や文化活動も盛ん","自分のペースで学べる"],
+    info:"私服OK（標準服あり）｜国公立大に強い", reco:"自由な環境で自分のペースで学びたい人！" },
+
+  { zone:3, no:20, name:"東京都立大泉高校附属中", type:"共学・都立", color:"#2f8f57", hensa:"目安57", acc:"◎◎", accMin:"約10分", route:"大泉学園駅から徒歩8分（地元！）", home:true, flag:"🏠 地元イチオシ！",
+    uni:"標準服", hp:"https://www.metro.ed.jp/oizumi-h/", img:"s19.jpg",
+    feats:["東大泉にある地元の公立6年一貫（学費が安い）","正門から続く桜並木の広いキャンパス","探究・国際教育に力を入れる"],
+    info:"標準服｜💰学費が安い・地元で人気上昇中", reco:"家から近い公立でしっかり学びたい人！" },
+];
+
+const markClass = m => m.startsWith("◎") ? "m-good" : m==="○" ? "m-ok" : "m-far";
+
+// ===== 色ユーティリティ =====
+function adjust(hex, amt){
+  let h=hex.replace('#','');
+  if(h.length===3) h=h.split('').map(x=>x+x).join('');
+  let r=parseInt(h.substr(0,2),16),g=parseInt(h.substr(2,2),16),b=parseInt(h.substr(4,2),16);
+  const cl=v=>Math.max(0,Math.min(255,v));
+  r=cl(r+amt);g=cl(g+amt);b=cl(b+amt);
+  return '#'+[r,g,b].map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+function mix(c1,c2,t){
+  const p=h=>{h=h.replace('#','');return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)];};
+  const a=p(c1),b=p(c2);
+  return '#'+a.map((v,i)=>Math.round(v+(b[i]-v)*t)).map(x=>x.toString(16).padStart(2,'0')).join('');
+}
+
+// ===== ハンガー（制服イラスト共通の上部） =====
+const HANGER = `
+  <path d="M50 9 a5 5 0 1 1 5 5" fill="none" stroke="#b9a16a" stroke-width="2.4"/>
+  <line x1="50" y1="14" x2="50" y2="21" stroke="#b9a16a" stroke-width="2.4"/>
+  <path d="M28 30 L50 21 L72 30" fill="none" stroke="#a7a7a7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+
+// ===== 学ラン =====
+function gakuranSVG(c){
+  const body="#262a33", body2="#15181f", trim=c;
+  return `<svg viewBox="0 0 100 122" xmlns="http://www.w3.org/2000/svg">${HANGER}
+    <path d="M50,24 L30,30 L16,44 L24,53 L33,46 L27,114 L50,116 L73,114 L67,46 L76,53 L84,44 L70,30 Z" fill="${body}"/>
+    <line x1="50" y1="32" x2="50" y2="114" stroke="${body2}" stroke-width="2"/>
+    <path d="M50,24 L38,29 L40,36 L50,32 L60,36 L62,29 Z" fill="${body2}"/>
+    <rect x="40" y="27.5" width="20" height="4" rx="2" fill="${trim}"/>
+    <g fill="#f4c542">
+      <circle cx="50" cy="44" r="2.3"/><circle cx="50" cy="58" r="2.3"/>
+      <circle cx="50" cy="72" r="2.3"/><circle cx="50" cy="86" r="2.3"/><circle cx="50" cy="100" r="2.3"/>
+    </g></svg>`;
+}
+
+// ===== ブレザー（標準服はグレーがかる） =====
+function blazerSVG(c, standard){
+  const body = standard ? mix(c,'#828a9e',.42) : c;
+  const body2 = adjust(body,-30);
+  const tie = standard ? "#4a5570" : "#22325c";
+  return `<svg viewBox="0 0 100 122" xmlns="http://www.w3.org/2000/svg">${HANGER}
+    <path d="M50,24 L30,30 L16,44 L24,53 L33,46 L27,114 L50,116 L73,114 L67,46 L76,53 L84,44 L70,30 Z" fill="${body}"/>
+    <path d="M50,27 L43,31 L50,62 L57,31 Z" fill="#ffffff"/>
+    <path d="M50,25 L36,30 L45,55 L50,38 Z" fill="${body2}"/>
+    <path d="M50,25 L64,30 L55,55 L50,38 Z" fill="${body2}"/>
+    <path d="M50,33 L46,37 L50,41 L54,37 Z" fill="${adjust(tie,-12)}"/>
+    <path d="M50,40 L46.5,43 L49,78 L50,82 L51,78 L53.5,43 Z" fill="${tie}"/>
+    <rect x="59" y="72" width="10" height="2.6" rx="1" fill="${body2}"/></svg>`;
+}
+
+// ===== 私服 =====
+function shifukuSVG(c){
+  const tee=c, tee2=adjust(c,-28);
+  return `<svg viewBox="0 0 100 122" xmlns="http://www.w3.org/2000/svg">${HANGER}
+    <path d="M50,26 L34,29 L18,42 L27,55 L37,47 L36,112 L64,112 L63,47 L73,55 L82,42 L66,29 Z" fill="${tee}"/>
+    <path d="M42,28 Q50,40 58,28" fill="none" stroke="${tee2}" stroke-width="3"/>
+    <polygon points="50,58 53.5,67 63,67 55,73 58,82 50,76 42,82 45,73 37,67 46.5,67" fill="#ffffff" opacity=".92"/>
+    <rect x="32" y="96" width="36" height="13" rx="6" fill="#ffffff"/>
+    <text x="50" y="105.5" text-anchor="middle" font-size="9" font-weight="900" fill="${tee2}" font-family="sans-serif">FREE</text></svg>`;
+}
+
+const uniLabel = {"学ラン":"学ラン","ブレザー":"ブレザー","私服":"私服OK","標準服":"標準服"};
+function uniformSVG(uni,c){
+  if(uni==="学ラン") return gakuranSVG(c);
+  if(uni==="私服") return shifukuSVG(c);
+  if(uni==="標準服") return blazerSVG(c,true);
+  return blazerSVG(c,false);
+}
+
+// ===== 校舎イラスト =====
+function buildingSVG(c){
+  const roof=adjust(c,-28), wall=mix(c,'#ffffff',.72), win=mix(c,'#ffffff',.5);
+  return `<svg viewBox="0 0 132 96" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="115" cy="16" r="10" fill="#ffdf6b"/>
+    <circle cx="14" cy="74" r="13" fill="#8ed79a"/><circle cx="120" cy="76" r="12" fill="#8ed79a"/>
+    <rect x="6" y="86" width="120" height="6" rx="3" fill="#cdeacb"/>
+    <rect x="31" y="40" width="70" height="46" rx="3" fill="${wall}" stroke="${roof}" stroke-width="2"/>
+    <polygon points="26,42 66,17 106,42" fill="${roof}"/>
+    <rect x="63" y="22" width="5" height="9" fill="${roof}"/>
+    <polygon points="68,22 81,25.5 68,29" fill="#ff6f91"/>
+    <circle cx="66" cy="35" r="5" fill="#fff" stroke="${roof}" stroke-width="1.4"/>
+    <line x1="66" y1="35" x2="66" y2="31.5" stroke="${roof}" stroke-width="1.2"/>
+    <line x1="66" y1="35" x2="68.5" y2="36" stroke="${roof}" stroke-width="1.2"/>
+    <g fill="${win}" stroke="${roof}" stroke-width="1">
+      <rect x="37" y="48" width="11" height="10" rx="1"/><rect x="53" y="48" width="11" height="10" rx="1"/>
+      <rect x="69" y="48" width="11" height="10" rx="1"/><rect x="85" y="48" width="11" height="10" rx="1"/>
+      <rect x="37" y="66" width="11" height="10" rx="1"/><rect x="85" y="66" width="11" height="10" rx="1"/>
+    </g>
+    <rect x="58" y="66" width="16" height="20" rx="2" fill="${roof}"/>
+    <circle cx="70" cy="76" r="1.3" fill="#fff"/></svg>`;
+}
+
+function cardHTML(s){
+  const tags = [`<span class="tag">${s.type}</span>`, s.home?'<span class="tag">🏠 通いやすい</span>':''].join("");
+  const feats = s.feats.map(f=>`<li>${f}</li>`).join("");
+  const img = "images/"+s.img;
+  return `
+  <div class="card">
+    ${s.flag?`<div class="home-flag">${s.flag}</div>`:''}
+    <a class="photo" href="${s.hp}" target="_blank" rel="noopener" title="${s.name}の公式サイトへ" style="background-image:url('${img}')">
+      <span class="no">${s.no}</span>
+      ${s.photoCap?`<span class="cap">${s.photoCap}</span>`:''}
+      <span class="hp-hint">🔗 公式HPへ</span>
+    </a>
+    <div class="top" style="background:linear-gradient(135deg, ${s.color}, ${s.color}cc)">
+      <div class="tags">${tags}</div>
+      <h3>${s.name}</h3>
+      <div class="meta">
+        <div class="chip hensa"><span class="lbl">偏差値の目安</span><span class="val">${s.hensa}</span></div>
+        <div class="chip acc"><span class="lbl">大泉学園から</span><span class="val"><span class="mark ${markClass(s.acc)}">${s.acc}</span>${s.accMin}</span></div>
+      </div>
+    </div>
+    <div class="body">
+      <ul class="feat">${feats}</ul>
+      <div class="info">
+        <div class="uni-mini">${uniformSVG(s.uni, s.color)}<b>${uniLabel[s.uni]}</b></div>
+        <div class="txt">🚃 <b>${s.route}</b><br>👔 ${s.info}</div>
+      </div>
+      <div class="reco"><span class="q">こんな子に</span> ${s.reco}</div>
+      <div class="photo-links">
+        <a class="photo-btn" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(s.name+' 校舎 制服')}">📷 もっと写真を見る</a>
+        <a class="photo-btn off" target="_blank" rel="noopener" href="${s.hp}">🏫 公式サイト</a>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ゾーンごとに描画
+[1,2,3].forEach(z=>{
+  document.getElementById("zone"+z).innerHTML =
+    schools.filter(s=>s.zone===z).map(cardHTML).join("");
+});
+
+// アクセス◎の学校をスポットライトに
+const near = schools.filter(s=>s.acc.startsWith("◎"))
+  .sort((a,b)=> (b.acc.length - a.acc.length)); // ◎◎を先頭に
+document.getElementById("accessGrid").innerHTML = near.map(s=>`
+  <div class="access-card ${s.acc==="◎◎"?"gold":""}">
+    <div class="nm">${s.name}<span style="font-size:11px;color:#8a90a3"> ／ ${s.type}</span></div>
+    <div class="tm">${s.accMin} <span style="font-size:13px">${s.acc}</span></div>
+    <div class="rt">${s.route}</div>
+  </div>`).join("");
+</script>
+</body>
+</html>
